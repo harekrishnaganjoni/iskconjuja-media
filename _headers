@@ -3,3 +3,5 @@
   Cache-Control: public, max-age=3600
 /books/index.json
   Cache-Control: public, max-age=60
+/wallpapers/index.json
+  Cache-Control: public, max-age=60

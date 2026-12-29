@@ -12,3 +12,6 @@ This folder is the whole media site. It is plain files, no build step.
 ## Adding a book
 Send the book file (import format, see docs/books-import-format.md) to Claude. The files come back in a `books` folder: upload that folder to the repository the same way (it replaces older files). Cloudflare republishes in about a minute. Nothing in the main site changes.
 Limits on the free plan: 20,000 files per site, 25 MB per file. Each chapter is its own small file.
+
+## Wallpapers
+`wallpapers/index.json` lists the pictures of the Wallpapers page in the member portal. For a new one add the files `phone/NAME-light.jpg` and `-dark.jpg` (1080x2400), `pc/` the same (1920x1080), the previews in `small/` (NAME-phone-light.webp and so on), and one line in the list.

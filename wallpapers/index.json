@@ -1,0 +1,15 @@
+{"wallpapers":[
+{"id": "krishna-balaram", "name": "Sri Sri Krishna Balaram", "sizes": ["phone", "pc"], "story": "krsna-book/18"},
+{"id": "krishna", "name": "Sri Krishna", "sizes": ["phone"], "story": "krsna-book/24"},
+{"id": "radha-krishna", "name": "Sri Krishna and Srimati Radharani", "sizes": ["pc"], "story": "caitanya-caritamrta-adi/7"},
+{"id": "radharani", "name": "Srimati Radharani", "sizes": ["phone"], "story": "caitanya-caritamrta-adi/7"},
+{"id": "gaura-nitai", "name": "Sri Sri Gaura Nitai", "sizes": ["phone", "pc"], "story": "caitanya-caritamrta-adi/4"},
+{"id": "shrinathji", "name": "Sri Shrinathji", "sizes": ["phone", "pc"], "story": "caitanya-caritamrta-madhya/3"},
+{"id": "subhadra", "name": "Srimati Subhadra", "sizes": ["phone", "pc"], "story": "krsna-book/89"},
+{"id": "krishna-feet", "name": "Lotus feet of Sri Krishna", "sizes": ["pc"], "story": "krsna-book/24"},
+{"id": "gaura-nitai-feet", "name": "Lotus feet of Sri Sri Gaura Nitai", "sizes": ["pc"], "story": "caitanya-caritamrta-adi/4"},
+{"id": "shrinathji-flowers", "name": "Flowers for Sri Shrinathji", "sizes": ["pc"], "story": "caitanya-caritamrta-madhya/3"},
+{"id": "mayapur", "name": "Sri Mayapur", "sizes": ["phone", "pc"], "story": "caitanya-caritamrta-adi/16"},
+{"id": "boat", "name": "The boat", "sizes": ["phone", "pc"], "story": "krsna-book/5"},
+{"id": "sky", "name": "The clear sky", "sizes": ["phone", "pc"], "story": "krsna-book/23"}
+]}
