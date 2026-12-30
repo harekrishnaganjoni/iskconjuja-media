@@ -9,3 +9,6 @@
   Content-Type: application/vnd.android.package-archive
 /wallpapers/app.json
   Cache-Control: public, max-age=60
+
+/archive/*
+  X-Robots-Tag: noindex
