@@ -5,3 +5,7 @@
   Cache-Control: public, max-age=60
 /wallpapers/index.json
   Cache-Control: public, max-age=60
+/wallpapers/krishna-wallpapers-*
+  Content-Type: application/vnd.android.package-archive
+/wallpapers/app.json
+  Cache-Control: public, max-age=60
