@@ -1,0 +1,23 @@
+The lettering in this folder: free fonts under the SIL Open Font License 1.1 (https://openfontlicense.org), cut down to the letters of the maha-mantra and of the lines on the pictures.
+
+Almendra-BoldItalic: Copyright (c) 2011-2012, Ana Sanfelippo (anasanfe@gmail.com), with Reserved Font Name 'Almendra'
+Pacifico-Regular: Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)
+CinzelDecorative-Bold: Copyright © 2012 Natanael Gama (info@ndiscovered.com), with Reserved Font Name 'Cinzel'
+BerkshireSwash-Regular: Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved
+Font Name "Berkshire Swash"
+GreatVibes-Regular: Copyright 2010 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
+Fondamento-Regular: Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved
+Font Name "Fondamento"
+CormorantUpright-Bold: Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+Parisienne-Regular: Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved
+Font Name "Parisienne"
+KaushanScript-Regular: Copyright (c) 2011, Pablo Impallari (www.impallari.com|impallari@gmail.com),
+Copyright (c) 2011, Igino Marini. (www.ikern.com|mail@iginomarini.com),
+with Reserved Font Name Kaushan Script.
+Philosopher-BoldItalic: Copyright 2011 The Philosopher Project Authors (https://github.com/alexeiva/philosopher)
+Amita-Bold: Copyright (c) 2014, Eduardo Rodriguez Tunni. Copyright (c) 2000, Modular Infotech, Pune, INDIA. All rights reserved. Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com). All rights reserved.
+EmilysCandy-Regular: Copyright (c) 2012 by Font Diner, Inc DBA Neapolitan (diner@fontdiner.com) with Reseved Font Name "Emilys Candy"
+YatraOne-Regular: Copyright 2014 The Yatra Project Authors.
+Laila-Bold: Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
+Kalam-Regular: Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
+MarckScript-Regular: Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>, Marck Fogel, with Reserved Font Names "Marck Script".
